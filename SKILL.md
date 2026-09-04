@@ -1,6 +1,11 @@
 ---
 name: hermes-skill-cleaner
+version: "1.0.0"
+display_name: "Hermes 技能审计清理器"
+display_name_en: "Hermes Skill Cleaner"
 description: "Audit Hermes skills: prompt-budget costs, duplicates, unused skills, compact descriptions."
+description_zh: "审计 Hermes 技能：prompt 预算占用、重复技能、未使用技能、过长描述压缩建议。"
+description_en: "Audit Hermes skills: prompt-budget costs, duplicates, unused skills, compact descriptions."
 ---
 
 # Hermes Skill Cleaner
